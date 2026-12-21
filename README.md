@@ -1,10 +1,12 @@
+<p align="center"><img src="assets/brand/logo-512.png" width="96" alt="Canvas Plus logo"></p>
+
 # Canvas Plus
 
 **A faster, friendlier front end for Canvas LMS: live grades, a what-if gradebook, and one agenda for every class.**
 
 🔗 **Live:** [usecanvascalc.com](https://usecanvascalc.com) · **Try the demo (no login):** [usecanvascalc.com/?demo](https://usecanvascalc.com/?demo) · **About:** [about.usecanvascalc.com](https://about.usecanvascalc.com)
 
-![Canvas Plus dashboard](assets/dashboard.png)
+![Canvas Plus dashboard](assets/screenshots/dashboard.png)
 
 > This is a public showcase repo. The production source code is private. It contains no application code. It holds a description of the product, how it's built, and a short sample of the code style.
 
@@ -20,6 +22,27 @@ Students connect their school's Canvas account. Canvas Plus then shows:
 - **Calendar:** a month grid and agenda, filtered by course, with personal assignments and events next to the Canvas ones.
 - **Notes:** quick notes you can pin to the sidebar.
 - **Themes and dark mode:** personal preferences, saved per user.
+
+## Screenshots
+
+All screenshots come from the public demo, which uses sample data.
+
+| | Dark | Light |
+| --- | --- | --- |
+| **Dashboard** | ![](assets/screenshots/dashboard.png) | ![](assets/screenshots/dashboard-light.png) |
+| **What-if gradebook** | ![](assets/screenshots/gradebook.png) | ![](assets/screenshots/gradebook-light.png) |
+| **Assignments** | ![](assets/screenshots/assignments.png) | ![](assets/screenshots/assignments-light.png) |
+| **Calendar** | ![](assets/screenshots/calendar.png) | ![](assets/screenshots/calendar-light.png) |
+| **Notes** | ![](assets/screenshots/notes.png) | ![](assets/screenshots/notes-light.png) |
+
+## Brand and assets
+
+| Asset | Files |
+| --- | --- |
+| Logo mark | [`logo.svg`](assets/brand/logo.svg) (teal `#237e73`), [`logo-white.svg`](assets/brand/logo-white.svg), [`logo-512.png`](assets/brand/logo-512.png) |
+| Wordmark | [`wordmark-light.png`](assets/brand/wordmark-light.png), [`wordmark-dark.png`](assets/brand/wordmark-dark.png) |
+| Course icons | [`subject-icons.svg`](assets/icons/subject-icons.svg), an SVG sprite of hand-drawn subject illustrations |
+| Cover backgrounds | [`assets/backgrounds/`](assets/backgrounds): Ocean Waves (default), Mountain Peak, Yosemite Dawn, Ocean, Illustrated valley, Illustrated lake |
 
 ## Tech stack
 
@@ -60,4 +83,4 @@ Use the in-app **Feedback** button, or open an issue on this repo.
 
 ## License
 
-© 2025–2026 Sahaj Khandelwal. **All rights reserved.** See [LICENSE](LICENSE). Canvas is a trademark of Instructure, Inc. Canvas Plus is an independent project and is not affiliated with Instructure.
+© 2025–2026 Sahaj Khandelwal. **All rights reserved.** See [LICENSE](LICENSE). The photo backgrounds Ocean Waves, Mountain Peak, Yosemite Dawn and Ocean come from [Unsplash](https://unsplash.com) under the [Unsplash License](https://unsplash.com/license). They belong to their photographers, and the all-rights-reserved notice doesn't cover them. Canvas is a trademark of Instructure, Inc. Canvas Plus is an independent project and is not affiliated with Instructure.
