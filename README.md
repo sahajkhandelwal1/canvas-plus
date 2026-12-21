@@ -42,7 +42,7 @@ All screenshots come from the public demo, which uses sample data.
 | Logo mark | [`logo.svg`](assets/brand/logo.svg) (teal `#237e73`), [`logo-white.svg`](assets/brand/logo-white.svg), [`logo-512.png`](assets/brand/logo-512.png) |
 | Wordmark | [`wordmark-light.png`](assets/brand/wordmark-light.png), [`wordmark-dark.png`](assets/brand/wordmark-dark.png) |
 | Course icons | [`subject-icons.svg`](assets/icons/subject-icons.svg), an SVG sprite of hand-drawn subject illustrations |
-| Cover backgrounds | [`assets/backgrounds/`](assets/backgrounds): Ocean Waves (default), Mountain Peak, Yosemite Dawn, Ocean |
+| Cover backgrounds | [`assets/backgrounds/`](assets/backgrounds): Ocean Waves (default), Mountain Peak, Yosemite Dawn, Ocean, Illustrated valley, Illustrated lake |
 
 ## Tech stack
 
